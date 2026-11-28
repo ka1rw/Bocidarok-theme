@@ -2,7 +2,7 @@
 
 [English](README.md) | **Tiếng Việt**
 
-Module theme phong cách **Bocchi the Rock!** cho [Mochy Music](https://github.com/realidkroo/Mochy-Music), trình phát nhạc Android mã nguồn mở. Màu hồng Bocchi, player riêng có album quay, sticker, kẹp tóc ôm viền album, các nút kính mờ và font riêng.
+Module theme phong cách **Bocchi the Rock!** cho [Mochy Music](https://github.com/realidkroo/Mochy-Music), trình phát nhạc Android mã nguồn mở.
 
 > Dự án fan làm, không liên kết với Mochy, tác giả hay studio của Bocchi the Rock!. Xem phần [Bản quyền](#bản-quyền--credits).
 
@@ -12,10 +12,10 @@ Module theme phong cách **Bocchi the Rock!** cho [Mochy Music](https://github.c
 
 | Thành phần | Mô tả |
 |---|---|
-| **Look** | accent hồng, tắt màu động theo cover, bo cover, bật blur và progressive blur |
+| **Look** | accent hồng, màu động theo cover, bo cover, bật blur và progressive blur |
 | **Font** | font áp dụng cho cả app (`scope: app`) |
 | **Nền toàn app** | wallpaper + lớp phủ tối + lớp grain (`appBackground`) |
-| **Player "Bocchi"** | album tròn quay chậm có khung, sticker, kẹp tóc ôm viền album, lyrics kiểu Mochy, khung kính mờ cho thanh tiến trình và nút điều khiển, thanh lyrics/hàng đợi cùng tông |
+| **Player "Bocchi"** | album quay tròn , sticker, lyrics , khung kính mờ cho thanh tiến trình và nút điều khiển, thanh lyrics/hàng đợi cùng tông |
 | **Tuỳ chọn** | accent hồng Bocchi / vàng Nijika / xanh Ryo / đỏ Kita, và bo cover tròn hơn |
 
 ## Cài đặt
@@ -68,7 +68,7 @@ Có thể Mochy giữ ảnh đã giải nén theo đường dẫn. Cách xử l�
 Giải mã ảnh 3000+ px sẽ ngốn RAM và làm giật máy yếu. Wallpaper 1080 px ngang là đủ.
 
 ### Font
-Font Ice Cream trong bản này thiếu phần lớn chữ tiếng Việt có dấu, nên tên bài hát tiếng Việt sẽ lẫn font khác. Nếu cần tiếng Việt đẹp, đổi `font.regular` sang một font hỗ trợ tiếng Việt (ví dụ Quicksand).
+Font Ice Cream trong bản này thiếu phần lớn chữ tiếng Việt có dấu, nên tên bài hát tiếng Việt sẽ lẫn font khác. Nếu cần tiếng Việt, đổi `font.regular` sang một font hỗ trợ tiếng Việt (ví dụ Quicksand).
 
 ## Build và phát hành
 
