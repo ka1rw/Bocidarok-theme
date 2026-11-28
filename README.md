@@ -2,7 +2,7 @@
 
 **English** | [Tiếng Việt](README.vi.md)
 
-A **Bocchi the Rock!** theme module for [Mochy Music](https://github.com/realidkroo/Mochy-Music), an open-source Android music player. Bocchi pink everywhere, plus a custom player with a slowly spinning album, stickers, a hair clip hugging the album's edge, frosted-glass controls and its own font.
+A **Bocchi the Rock!** theme module for [Mochy Music](https://github.com/realidkroo/Mochy-Music), an open-source Android music player. Bocchi pink everywhere, plus a custom player with a spinning album, stickers, a hair clip , frosted-glass controls and its own font.
 
 > Fan-made. Not affiliated with Mochy, the creators of Bocchi the Rock!, or any studio. See [Copyright & credits](#copyright--credits).
 
@@ -12,7 +12,7 @@ A **Bocchi the Rock!** theme module for [Mochy Music](https://github.com/realidk
 
 | Part | Description |
 |---|---|
-| **Look** | pink accent, cover colours off, rounded covers, blur and progressive blur on |
+| **Look** | pink accent, cover colours , rounded covers, blur and progressive blur on |
 | **Font** | applied to the whole app (`scope: app`) |
 | **App background** | wallpaper + dark veil + grain layer (`appBackground`) |
 | **"Bocchi" player** | round spinning album with a frame, stickers, a hair clip hugging the album edge, Mochy-style lyrics, a frosted panel for the seek bar and controls, and a lyrics/queue bar in the same tone |
