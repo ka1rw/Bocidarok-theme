@@ -6,7 +6,7 @@ A **Bocchi the Rock!** theme module for [Mochy Music](https://github.com/realidk
 
 > Fan-made. Not affiliated with Mochy, the creators of Bocchi the Rock!, or any studio. See [Copyright & credits](#copyright--credits).
 
-![banner](images/banner-v2.webp)
+![banner](banner-v2.webp)
 
 ## What's inside
 
