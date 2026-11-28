@@ -6,7 +6,7 @@ Module theme phong cách **Bocchi the Rock!** cho [Mochy Music](https://github.c
 
 > Dự án fan làm, không liên kết với Mochy, tác giả hay studio của Bocchi the Rock!. Xem phần [Bản quyền](#bản-quyền--credits).
 
-![banner](images/banner-v2.webp)
+![banner](banner-v2.webp)
 
 ## Có gì trong module
 
