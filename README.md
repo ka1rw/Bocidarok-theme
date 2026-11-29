@@ -24,7 +24,7 @@ A **Bocchi the Rock!** theme module for [Mochy Music](https://github.com/realidk
 1. Download `bocchi-theme.mochyymodule.zip` from the [Releases](../../releases) page.
 2. In Mochy: **Settings → Modules → Add a module → Add from a file**, pick the zip, tap **Add**.
 3. Open the module's page and flip **Enable**.
-4. If the player doesn't switch by itself, **hold the player** and pick the **Bocchi** style.
+4. If the player doesn't switch by itself, **change the player** and pick the **Bocchi** style.
 
 **Option 2: from GitHub**
 In Mochy: **Settings → Modules → Add a module → From GitHub**, then paste this repo's link. Mochy picks the zip with `mochyymodule` in its name from the newest release, and later releases show up as an **update** button.
