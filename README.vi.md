@@ -24,7 +24,7 @@ Module theme phong cách **Bocchi the Rock!** cho [Mochy Music](https://github.c
 1. Tải `bocchi-theme.mochyymodule.zip` ở trang [Releases](../../releases).
 2. Mochy: **Settings → Modules → Add a module → Add from a file**, chọn file zip, bấm **Add**.
 3. Mở trang module, bật **Enable**.
-4. Nếu player chưa tự chuyển, **giữ player** rồi chọn style **Bocchi**.
+4. Nếu player chưa tự chuyển, **player** rồi chọn style **Bocchi**.
 
 **Cách 2: từ GitHub**
 Mochy: **Settings → Modules → Add a module → From GitHub**, dán link repo này. Mochy lấy file zip có chữ `mochyymodule` trong tên ở release mới nhất. Các bản sau sẽ hiện nút **update** tự động.
